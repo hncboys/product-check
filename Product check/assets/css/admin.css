@@ -1,0 +1,631 @@
+/**
+ * Admin Styles for Esalat Kala Plugin (Dark/Light Mode)
+ * @author SG
+ * Supports both WordPress light and dark modes with full accessibility
+ */
+
+:root {
+	/* Light Mode Colors */
+	--ak-light-bg: #f8f9fa;
+	--ak-light-text: #1e293b;
+	--ak-light-border: #dee2e6;
+	--ak-light-card-bg: #ffffff;
+	--ak-light-input-bg: #ffffff;
+	--ak-light-input-border: #bdbdbd;
+	--ak-light-hover-bg: #f1f5f9;
+	--ak-light-placeholder: #6b7280;
+
+	/* Dark Mode Colors */
+	--ak-dark-bg: #0f172a;
+	--ak-dark-text: #f1f5f9;
+	--ak-dark-border: #334155;
+	--ak-dark-card-bg: #1e293b;
+	--ak-dark-input-bg: #0f172a;
+	--ak-dark-input-border: #475569;
+	--ak-dark-hover-bg: #1e293b;
+	--ak-dark-placeholder: #94a3b8;
+
+	/* Semantic Colors (Light Mode) */
+	--ak-light-primary: #0073aa;
+	--ak-light-primary-dark: #005a87;
+	--ak-light-success: #28a745;
+	--ak-light-danger: #dc3545;
+	--ak-light-warning: #ffc107;
+	--ak-light-info: #17a2b8;
+	--ak-light-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	--ak-light-shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+
+	/* Semantic Colors (Dark Mode) */
+	--ak-dark-primary: #3b82f6;
+	--ak-dark-primary-dark: #2563eb;
+	--ak-dark-success: #10b981;
+	--ak-dark-danger: #ef4444;
+	--ak-dark-warning: #f59e0b;
+	--ak-dark-info: #06b6d4;
+	--ak-dark-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+	--ak-dark-shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.4);
+
+	/* Active Variables (default to light mode) */
+	--ak-bg: var(--ak-light-bg);
+	--ak-text: var(--ak-light-text);
+	--ak-border: var(--ak-light-border);
+	--ak-card-bg: var(--ak-light-card-bg);
+	--ak-input-bg: var(--ak-light-input-bg);
+	--ak-input-border: var(--ak-light-input-border);
+	--ak-hover-bg: var(--ak-light-hover-bg);
+	--ak-placeholder: var(--ak-light-placeholder);
+	--ak-primary: var(--ak-light-primary);
+	--ak-primary-dark: var(--ak-light-primary-dark);
+	--ak-success: var(--ak-light-success);
+	--ak-danger: var(--ak-light-danger);
+	--ak-warning: var(--ak-light-warning);
+	--ak-info: var(--ak-light-info);
+	--ak-shadow: var(--ak-light-shadow);
+	--ak-shadow-lg: var(--ak-light-shadow-lg);
+}
+
+/* Dark Mode - Detect via WordPress dark mode preference */
+@media (prefers-color-scheme: dark) {
+	:root {
+		--ak-bg: var(--ak-dark-bg);
+		--ak-text: var(--ak-dark-text);
+		--ak-border: var(--ak-dark-border);
+		--ak-card-bg: var(--ak-dark-card-bg);
+		--ak-input-bg: var(--ak-dark-input-bg);
+		--ak-input-border: var(--ak-dark-input-border);
+		--ak-hover-bg: var(--ak-dark-hover-bg);
+		--ak-placeholder: var(--ak-dark-placeholder);
+		--ak-primary: var(--ak-dark-primary);
+		--ak-primary-dark: var(--ak-dark-primary-dark);
+		--ak-success: var(--ak-dark-success);
+		--ak-danger: var(--ak-dark-danger);
+		--ak-warning: var(--ak-dark-warning);
+		--ak-info: var(--ak-dark-info);
+		--ak-shadow: var(--ak-dark-shadow);
+		--ak-shadow-lg: var(--ak-dark-shadow-lg);
+	}
+}
+
+/* WordPress Admin Dark Mode Support */
+body.admin-color-dark {
+	--ak-bg: var(--ak-dark-bg);
+	--ak-text: var(--ak-dark-text);
+	--ak-border: var(--ak-dark-border);
+	--ak-card-bg: var(--ak-dark-card-bg);
+	--ak-input-bg: var(--ak-dark-input-bg);
+	--ak-input-border: var(--ak-dark-input-border);
+	--ak-hover-bg: var(--ak-dark-hover-bg);
+	--ak-placeholder: var(--ak-dark-placeholder);
+	--ak-primary: var(--ak-dark-primary);
+	--ak-primary-dark: var(--ak-dark-primary-dark);
+	--ak-success: var(--ak-dark-success);
+	--ak-danger: var(--ak-dark-danger);
+	--ak-warning: var(--ak-dark-warning);
+	--ak-info: var(--ak-dark-info);
+	--ak-shadow: var(--ak-dark-shadow);
+	--ak-shadow-lg: var(--ak-dark-shadow-lg);
+}
+
+/* ============ MAIN CONTAINER ============ */
+.ak-admin-wrap {
+	direction: rtl;
+	text-align: right;
+	max-width: 1200px;
+	background-color: var(--ak-bg);
+	color: var(--ak-text);
+	transition: background-color 0.3s ease, color 0.3s ease;
+	padding: 20px;
+}
+
+.ak-admin-wrap h1 {
+	margin-bottom: 30px;
+	font-size: 32px;
+	font-weight: 600;
+	color: var(--ak-text);
+	border-bottom: 3px solid var(--ak-primary);
+	padding-bottom: 15px;
+	transition: color 0.3s ease;
+}
+
+.ak-admin-wrap h2 {
+	font-size: 24px;
+	font-weight: 600;
+	color: var(--ak-text);
+	margin-bottom: 20px;
+	margin-top: 0;
+}
+
+.ak-admin-wrap h3 {
+	font-size: 18px;
+	font-weight: 600;
+	color: var(--ak-text);
+	margin-bottom: 15px;
+}
+
+.ak-admin-wrap h4 {
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--ak-text);
+	margin-bottom: 10px;
+}
+
+/* ============ TAB NAVIGATION ============ */
+.nav-tab-wrapper {
+	background: linear-gradient(135deg, var(--ak-hover-bg) 0%, var(--ak-card-bg) 100%);
+	border-bottom: 2px solid var(--ak-border);
+	margin-bottom: 30px;
+	border-radius: 6px 6px 0 0;
+	padding: 0;
+	overflow: hidden;
+	box-shadow: var(--ak-shadow);
+	transition: all 0.3s ease;
+}
+
+.nav-tab {
+	background-color: transparent;
+	border-bottom: 3px solid transparent;
+	color: var(--ak-primary);
+	margin-left: 0;
+	margin-right: 15px;
+	padding: 15px 20px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	text-decoration: none;
+}
+
+.nav-tab:hover {
+	background-color: var(--ak-hover-bg);
+	border-bottom-color: var(--ak-primary);
+}
+
+.nav-tab-active {
+	background-color: transparent;
+	border-bottom-color: var(--ak-primary) !important;
+	color: var(--ak-text);
+	font-weight: 600;
+}
+
+/* ============ TAB CONTENT ============ */
+.tab-content {
+	animation: fadeIn 0.3s ease;
+	background-color: var(--ak-bg);
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.ak-loading,
+.ak-error {
+	padding: 20px;
+	border-radius: 6px;
+	text-align: center;
+	font-weight: 500;
+}
+
+.ak-loading {
+	background-color: var(--ak-info);
+	color: #ffffff;
+}
+
+.ak-error {
+	background-color: var(--ak-danger);
+	color: #ffffff;
+}
+
+/* ============ CARDS ============ */
+.ak-card {
+	background-color: var(--ak-card-bg);
+	border: 1px solid var(--ak-border);
+	border-radius: 8px;
+	padding: 25px;
+	margin-bottom: 25px;
+	box-shadow: var(--ak-shadow);
+	transition: all 0.3s ease;
+}
+
+.ak-card:hover {
+	box-shadow: var(--ak-shadow-lg);
+	border-color: var(--ak-primary);
+}
+
+/* ============ FORMS ============ */
+.ak-form {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.ak-form-group {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.ak-form-group label {
+	font-weight: 600;
+	color: var(--ak-text);
+	font-size: 14px;
+	transition: color 0.3s ease;
+}
+
+.ak-form-group label:hover {
+	color: var(--ak-primary);
+}
+
+.ak-form-input,
+.ak-form-input:focus {
+	background-color: var(--ak-input-bg);
+	color: var(--ak-text);
+	border: 1.5px solid var(--ak-input-border);
+	border-radius: 6px;
+	padding: 12px 15px;
+	font-size: 14px;
+	font-family: inherit;
+	transition: all 0.3s ease;
+	outline: none;
+}
+
+.ak-form-input:focus {
+	border-color: var(--ak-primary);
+	box-shadow: 0 0 0 3px rgba(0, 115, 170, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+	.ak-form-input:focus {
+		box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+	}
+}
+
+.ak-form-input::placeholder {
+	color: var(--ak-placeholder);
+}
+
+.ak-form-input:disabled {
+	background-color: var(--ak-hover-bg);
+	opacity: 0.7;
+	cursor: not-allowed;
+}
+
+/* ============ BUTTONS ============ */
+.button {
+	background-color: var(--ak-primary);
+	color: #ffffff;
+	border: none;
+	border-radius: 6px;
+	padding: 12px 25px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	font-size: 14px;
+}
+
+.button:hover {
+	background-color: var(--ak-primary-dark);
+	transform: translateY(-2px);
+	box-shadow: var(--ak-shadow);
+}
+
+.button:active {
+	transform: translateY(0);
+}
+
+.button:disabled {
+	background-color: var(--ak-placeholder);
+	cursor: not-allowed;
+	opacity: 0.7;
+}
+
+.button-primary {
+	background-color: var(--ak-primary);
+}
+
+.button-primary:hover {
+	background-color: var(--ak-primary-dark);
+}
+
+.button-secondary {
+	background-color: var(--ak-border);
+	color: var(--ak-text);
+}
+
+.button-secondary:hover {
+	background-color: var(--ak-input-border);
+}
+
+.button-small {
+	padding: 8px 15px;
+	font-size: 12px;
+}
+
+/* ============ BADGES ============ */
+.ak-badge {
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 20px;
+	font-size: 12px;
+	font-weight: 600;
+	text-align: center;
+	transition: all 0.3s ease;
+}
+
+.ak-badge-success {
+	background-color: var(--ak-success);
+	color: #ffffff;
+}
+
+.ak-badge-danger {
+	background-color: var(--ak-danger);
+	color: #ffffff;
+}
+
+.ak-badge-warning {
+	background-color: var(--ak-warning);
+	color: #000000;
+}
+
+.ak-badge-info {
+	background-color: var(--ak-info);
+	color: #ffffff;
+}
+
+.ak-badge:hover {
+	transform: scale(1.05);
+}
+
+/* ============ TABLES ============ */
+.wp-list-table {
+	background-color: var(--ak-card-bg) !important;
+	color: var(--ak-text) !important;
+	border-color: var(--ak-border) !important;
+}
+
+.wp-list-table th {
+	background-color: var(--ak-hover-bg) !important;
+	color: var(--ak-text) !important;
+	border-color: var(--ak-border) !important;
+	font-weight: 600;
+	padding: 15px !important;
+}
+
+.wp-list-table td {
+	border-color: var(--ak-border) !important;
+	vertical-align: middle;
+	padding: 12px 15px !important;
+	color: var(--ak-text) !important;
+}
+
+.wp-list-table tbody tr:hover {
+	background-color: var(--ak-hover-bg) !important;
+}
+
+.wp-list-table tbody tr:nth-child(odd) {
+	background-color: var(--ak-bg);
+}
+
+.wp-list-table tbody tr:nth-child(even) {
+	background-color: var(--ak-card-bg);
+}
+
+.ak-warn-high-count {
+	background-color: rgba(245, 158, 11, 0.1);
+	border-right: 3px solid var(--ak-warning);
+}
+
+/* ============ PAGINATION ============ */
+.tablenav {
+	background-color: var(--ak-card-bg);
+	border-color: var(--ak-border);
+	border-radius: 6px;
+	padding: 15px;
+}
+
+.tablenav-pages {
+	color: var(--ak-text);
+	text-align: center;
+	padding: 15px;
+}
+
+.tablenav-pages a,
+.tablenav-pages span.page-numbers {
+	background-color: var(--ak-input-bg);
+	border: 1px solid var(--ak-input-border);
+	color: var(--ak-primary);
+	padding: 8px 12px;
+	margin: 0 3px;
+	border-radius: 4px;
+	text-decoration: none;
+	transition: all 0.3s ease;
+	display: inline-block;
+}
+
+.tablenav-pages a:hover {
+	background-color: var(--ak-primary);
+	color: #ffffff;
+	border-color: var(--ak-primary);
+}
+
+.tablenav-pages .current {
+	background-color: var(--ak-primary);
+	color: #ffffff;
+	border-color: var(--ak-primary);
+	font-weight: 600;
+}
+
+/* ============ MESSAGES ============ */
+.ak-form-message {
+	padding: 12px 15px;
+	border-radius: 6px;
+	font-weight: 500;
+	display: none;
+	transition: all 0.3s ease;
+	margin-top: 10px;
+}
+
+.ak-form-message.success {
+	background-color: rgba(40, 167, 69, 0.1);
+	color: var(--ak-success);
+	border: 1px solid var(--ak-success);
+	display: block;
+}
+
+.ak-form-message.error {
+	background-color: rgba(220, 53, 69, 0.1);
+	color: var(--ak-danger);
+	border: 1px solid var(--ak-danger);
+	display: block;
+}
+
+/* ============ CODE ============ */
+code {
+	background-color: var(--ak-hover-bg);
+	color: var(--ak-primary);
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-family: 'Courier New', monospace;
+	font-size: 13px;
+}
+
+/* ============ SECTIONS ============ */
+.ak-serials-section,
+.ak-reports-section,
+.ak-settings-section {
+	background-color: var(--ak-bg);
+}
+
+/* ============ SEARCH & FILTERS ============ */
+.ak-search-box {
+	margin-bottom: 20px;
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.ak-search-box input[type="text"],
+.ak-search-box select {
+	background-color: var(--ak-input-bg);
+	color: var(--ak-text);
+	border: 1px solid var(--ak-input-border);
+	border-radius: 6px;
+	padding: 10px 15px;
+	font-size: 14px;
+	transition: all 0.3s ease;
+}
+
+.ak-search-box input[type="text"]:focus,
+.ak-search-box select:focus {
+	border-color: var(--ak-primary);
+	outline: none;
+}
+
+.ak-search-box input[type="checkbox"] {
+	cursor: pointer;
+	margin: 0 8px 0 0;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 768px) {
+	.ak-admin-wrap {
+		padding: 10px;
+	}
+
+	.ak-card {
+		padding: 15px;
+	}
+
+	.ak-admin-wrap h1 {
+		font-size: 24px;
+	}
+
+	.ak-search-box {
+		flex-direction: column;
+	}
+
+	.ak-search-box input,
+	.ak-search-box select,
+	.ak-search-box button {
+		width: 100%;
+	}
+
+	.wp-list-table {
+		font-size: 13px;
+	}
+
+	.wp-list-table th,
+	.wp-list-table td {
+		padding: 8px !important;
+	}
+
+	.nav-tab {
+		padding: 10px 15px;
+		margin-right: 5px;
+		font-size: 13px;
+	}
+}
+
+/* ============ ACCESSIBILITY ============ */
+.ak-admin-wrap *:focus {
+	outline: 2px solid var(--ak-primary);
+	outline-offset: 2px;
+}
+
+.button:focus,
+.nav-tab:focus,
+.ak-form-input:focus {
+	outline: 2px solid var(--ak-primary);
+	outline-offset: 2px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+	.ak-admin-wrap,
+	.ak-card,
+	.button,
+	.nav-tab,
+	.ak-form-input,
+	.tab-content {
+		transition: none !important;
+		animation: none !important;
+	}
+}
+
+/* High contrast mode */
+@media (prefers-contrast: more) {
+	.ak-card {
+		border-width: 2px;
+	}
+
+	.button {
+		border: 2px solid currentColor;
+	}
+
+	.nav-tab {
+		border-width: 4px;
+	}
+}
+
+/* Print styles */
+@media print {
+	.nav-tab-wrapper,
+	.button,
+	.ak-search-box {
+		display: none;
+	}
+
+	.ak-card {
+		box-shadow: none;
+		border: 1px solid #000;
+	}
+
+	.wp-list-table {
+		border: 1px solid #000;
+	}
+}

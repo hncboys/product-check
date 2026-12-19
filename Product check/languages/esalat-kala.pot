@@ -1,0 +1,143 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+msgid ""
+msgstr ""
+"Project-Id-Version: asalat-kala 1.0\n"
+"POT-Creation-Date: 2026-01-25 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Persian <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GitHub Copilot\n"
+
+#: includes/class-admin.php:24
+msgid "اصالت کالا"
+msgstr ""
+
+#: includes/class-admin.php:30
+msgid "سریال‌ها"
+msgstr ""
+
+#: includes/class-admin.php:32
+msgid "تنظیمات"
+msgstr ""
+
+#: includes/class-admin.php:34
+msgid "گزارش‌ها"
+msgstr ""
+
+#: includes/class-admin.php:70
+msgid "افزودن سریال"
+msgstr ""
+
+#: includes/class-admin.php:81
+msgid "سریال:"
+msgstr ""
+
+#: includes/class-admin.php:93
+msgid "افزودن"
+msgstr ""
+
+#: includes/class-admin.php:106
+msgid "ایمپورت از فایل"
+msgstr ""
+
+#: includes/class-admin.php:114
+msgid "فایل (txt, csv, xlsx):"
+msgstr ""
+
+#: includes/class-admin.php:122
+msgid "ایمپورت"
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "فایل‌های ایمپورت شده"
+msgstr ""
+
+#: includes/class-admin.php:199
+msgid "هیچ سریالی یافت نشد."
+msgstr ""
+
+#: includes/class-admin.php:210
+msgid "عمل دسته‌ای"
+msgstr ""
+
+#: includes/class-admin.php:215
+msgid "حذف"
+msgstr ""
+
+#: includes/class-admin.php:277
+msgid "لیست سیاه"
+msgstr ""
+
+#: includes/class-admin.php:281
+msgid "معتبر"
+msgstr ""
+
+#: includes/class-admin.php:318
+msgid "دستی"
+msgstr ""
+
+#: includes/class-admin.php:426
+msgid "تنظیمات"
+msgstr ""
+
+#: includes/class-admin.php:457
+msgid "پیام کد معتبر:"
+msgstr ""
+
+#: includes/class-admin.php:470
+msgid "پیام کد نامعتبر:"
+msgstr ""
+
+#: includes/class-admin.php:484
+msgid "پیام لیست سیاه:"
+msgstr ""
+
+#: includes/class-admin.php:509
+msgid "شورتکد"
+msgstr ""
+
+#: includes/class-admin.php:512
+msgid "[asalat_kala]"
+msgstr ""
+
+#: includes/class-admin.php:536
+msgid "ذخیره تنظیمات"
+msgstr ""
+
+#: includes/class-admin.php:608
+msgid "هیچ گزارشی وجود ندارد."
+msgstr ""
+
+#: includes/class-importer.php:XXX
+msgid "ایمپورت موفق: %d سریال افزوده شد، %d تکراری، %d خطا"
+msgstr ""
+
+#: includes/class-admin.php:XXX
+msgid "دسترسی رد شد."
+msgstr ""
+
+#: includes/class-admin.php:XXX
+msgid "سریال خالی است."
+msgstr ""
+
+#: includes/class-admin.php:XXX
+msgid "فایلی انتخاب نشده است."
+msgstr ""
+
+#: includes/class-admin.php:XXX
+msgid "سریال نامعتبر است."
+msgstr ""
+
+#: includes/class-admin.php:XXX
+msgid "داده‌های نامعتبر."
+msgstr ""
+
+#: includes/class-admin.php:XXX
+msgid "تنظیمات ذخیره شدند."
+msgstr ""

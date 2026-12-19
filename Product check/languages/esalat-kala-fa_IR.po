@@ -1,0 +1,136 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: asalat-kala 1.0\n"
+"PO-Revision-Date: 2026-02-25 07:21+0000\n"
+"Last-Translator: Auto Generated <noreply@localhost>\n"
+"Language-Team: فارسی\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Loco https://localise.biz/"
+
+#: includes/class-admin.php:512
+msgid "[asalat_kala]"
+msgstr "[asalat_kala]"
+
+#: includes/class-admin.php:24
+msgid "اصالت کالا"
+msgstr "اصالت کالا"
+
+#: includes/class-admin.php:93
+msgid "افزودن"
+msgstr "افزودن"
+
+#: includes/class-admin.php:70
+msgid "افزودن سریال"
+msgstr "افزودن سریال"
+
+#: includes/class-admin.php:122
+msgid "ایمپورت"
+msgstr "ایمپورت"
+
+#: includes/class-admin.php:106
+msgid "ایمپورت از فایل"
+msgstr "ایمپورت از فایل"
+
+#: includes/class-importer.php:XXX
+msgid "ایمپورت موفق: %d سریال افزوده شد، %d تکراری، %d خطا"
+msgstr "ایمپورت موفق: %d سریال افزوده شد، %d تکراری، %d خطا"
+
+#: includes/class-admin.php:426
+msgid "تنظیمات"
+msgstr "تنظیمات"
+
+#: includes/class-admin.php:XXX
+msgid "تنظیمات ذخیره شدند."
+msgstr "تنظیمات ذخیره شدند."
+
+#: includes/class-admin.php:215
+msgid "حذف"
+msgstr "حذف"
+
+#: includes/class-admin.php:XXX
+msgid "داده‌های نامعتبر."
+msgstr "داده‌های نامعتبر."
+
+#: includes/class-admin.php:XXX
+msgid "دسترسی رد شد."
+msgstr "دسترسی رد شد."
+
+#: includes/class-admin.php:318
+msgid "دستی"
+msgstr "دستی"
+
+#: includes/class-admin.php:536
+msgid "ذخیره تنظیمات"
+msgstr "ذخیره تنظیمات"
+
+#: includes/class-admin.php:XXX
+msgid "سریال خالی است."
+msgstr "سریال خالی است."
+
+#: includes/class-admin.php:XXX
+msgid "سریال نامعتبر است."
+msgstr "سریال نامعتبر است."
+
+#: includes/class-admin.php:81
+msgid "سریال:"
+msgstr "سریال:"
+
+#: includes/class-admin.php:30
+msgid "سریال‌ها"
+msgstr "سریال‌ها"
+
+#: includes/class-admin.php:509
+msgid "شورتکد"
+msgstr "شورتکد"
+
+#: includes/class-admin.php:210
+msgid "عمل دسته‌ای"
+msgstr "عمل دسته‌ای"
+
+#: includes/class-admin.php:114
+msgid "فایل (txt, csv, xlsx):"
+msgstr "فایل (txt, csv, xlsx):"
+
+#: includes/class-admin.php:XXX
+msgid "فایلی انتخاب نشده است."
+msgstr "فایلی انتخاب نشده است."
+
+#: includes/class-admin.php:164
+msgid "فایل‌های ایمپورت شده"
+msgstr "فایل‌های ایمپورت شده"
+
+#: includes/class-admin.php:277
+msgid "لیست سیاه"
+msgstr "لیست سیاه"
+
+#: includes/class-admin.php:281
+msgid "معتبر"
+msgstr "معتبر"
+
+#: includes/class-admin.php:199
+msgid "هیچ سریالی یافت نشد."
+msgstr "هیچ سریالی یافت نشد."
+
+#: includes/class-admin.php:608
+msgid "هیچ گزارشی وجود ندارد."
+msgstr "هیچ گزارشی وجود ندارد."
+
+#: includes/class-admin.php:484
+msgid "پیام لیست سیاه:"
+msgstr "پیام لیست سیاه:"
+
+#: includes/class-admin.php:457
+msgid "پیام کد معتبر:"
+msgstr "پیام کد معتبر:"
+
+#: includes/class-admin.php:470
+msgid "پیام کد نامعتبر:"
+msgstr "پیام کد نامعتبر:"
+
+#: includes/class-admin.php:34
+msgid "گزارش‌ها"
+msgstr "گزارش‌ها"
